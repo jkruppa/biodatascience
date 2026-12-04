@@ -28,7 +28,8 @@ p_science_myth
 ```
 
 - Foerster and radical constructivism Glanville(2001) @glanville2001observing and Von Foerster (1973) @von2018constructing
-
+- What is science and what is false? @pigliucci2026happy
+- Elephant story of the blind monks.
 :::
 
 *Last modified on `r format(fs::file_info("chapter-01-what-is-science.qmd")$modification_time, '%d. %B %Y at %H:%M:%S')`*
