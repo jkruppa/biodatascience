@@ -12,14 +12,70 @@ source("images/part_3/part_3_theory_testing.R")
 ## General background
 
 
+```{mermaid}
+flowchart TD
+  A(Impression) --> C[relative to]
+  C e1@--> D(Reality)
+  D --> D.1[is]
+  D.1 e2@--> D.1.1(TRUE):::trueclass
+  D.1 e3@--> D.1.2(FALSE):::falseclass
+  C e4@--> E(Myself)
+  E --> E.1[appears]
+  E.1.1 e5@--> F.1[convincing]  
+  E.1 e6@--> E.1.1(TRUE):::trueclass e8@--> E.1.1.1(Accept)
+  E.1 e7@--> E.1.2(FALSE):::falseclass e9@--> E.1.2.1(Reject)
+  F.1.1 e10@--> G.1[contradicted by other impressions]
+  F.1 e11@--> F.1.1(TRUE):::falseclass e15@--> F.1.1.1(Accept)
+  F.1 e12@--> F.1.2(FALSE):::trueclass e16@--> F.1.2.1(Reject)  
+  G.1 e13@--> G.1.1(TRUE):::trueclass e17@--> G.1.1.1(Reject)
+  G.1 e14@--> G.1.2(FALSE):::falseclass e18@--> G.1.2.1(Adequately explored) 
+  e1@{ curve: linear }
+  e2@{ curve: linear }  
+  e3@{ curve: linear }  
+  e4@{ curve: linear } 
+  e5@{ curve: linear }
+  e6@{ curve: linear }  
+  e7@{ curve: linear }  
+  e8@{ curve: linear }
+  e9@{ curve: linear }
+  e10@{ curve: linear }
+  e11@{ curve: linear }  
+  e12@{ curve: linear }  
+  e13@{ curve: linear } 
+  e14@{ curve: linear }
+  e15@{ curve: linear }  
+  e16@{ curve: linear }  
+  e17@{ curve: linear }
+  e18@{ curve: linear }
+  classDef trueclass fill:#9C179E80
+  classDef falseclass fill:#FCA63680  
+```
 
+
+$$
+Pr(elephant \mid four\; legs)
+$$
+$$
+Pr(four\; legs \mid elephant)
+$$
+$$
+Pr(guilty \mid evidence)
+$$
+$$
+Pr(evidence \mid guilty)
+$$
+
+$$
+Pr(evidence \mid innocent)
+$$
+Innocent means to be no offender and not guilty. Not innocent means to be a offender and guilty.
 
 ```{r}
 #| message: false
 #| echo: false
 #| warning: false
 #| fig-align: center
-#| fig-height: 5
+#| fig-height: 5.5
 #| fig-width: 12
 #| fig-cap: "foo"
 #| label: fig-bias-variance
