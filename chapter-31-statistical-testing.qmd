@@ -11,6 +11,26 @@ source("images/part_3/part_3_theory_testing.R")
 
 ## General background
 
+```{mermaid}
+%%| label: fig-mermaid-stat
+%%| fig-cap: "Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur untereinander. Die Behandlungen sind in den Tischen genested und die Tische in den Gewächshäusern."
+
+flowchart LR
+  A([Statistical test]):::standard --> B{"$$T_D \leq T_{\alpha = 5\%}"$$}:::decision
+  B e1@--> C([TRUE]):::trueclass e3@--> E([Reject $$\;H_0$$]):::rejectclass
+  B e2@--> D([FALSE]):::falseclass e4@--> F([Accept $$\;H_0$$]):::acceptclass    
+  e1@{ curve: linear }
+  e2@{ curve: linear }  
+  e3@{ curve: linear }   
+  e4@{ curve: linear } 
+  linkStyle default stroke:black
+  classDef standard fill:#F2F2F2,color:black  
+  classDef decision fill:#FCA63680,color:black,font-size:24px
+  classDef trueclass fill:#0D088780,color:black
+  classDef falseclass fill:#E1646280,color:black
+  classDef acceptclass fill:#F2F2F2,color:black
+  classDef rejectclass fill:#F2F2F2,color:black
+```
 
 ```{mermaid}
 %%| label: fig-mermaid-pval
