@@ -466,7 +466,7 @@ window.Quarto = {
 </header>
 
 
-<p><em>Last modified on 04. December 2026 at 19:28:37</em></p>
+<p><em>Last modified on 05. December 2026 at 09:46:45</em></p>
 <blockquote class="blockquote">
 <p><em>“A quote.” — Dan Meyer</em></p>
 </blockquote>
@@ -536,7 +536,7 @@ Figure&nbsp;10.2: Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur 
 </div>
 </div>
 </div>
-<div class="cell" data-fig-width="7" data-layout-align="default">
+<div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div id="fig-mermaid-01" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -544,20 +544,21 @@ Figure&nbsp;10.2: Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur 
 <div>
 
 <pre class="mermaid mermaid-js" data-label="fig-mermaid-01">flowchart TD
-  A([**Impression**
-  of an object, thing, or observation]):::standard --&gt; C{{relative to}}:::decision
-  C e1@--&gt; D([**Reality**]):::standard
+  A(**Impression**
+  of an object or observation
+  *Impression of nature*):::standard --&gt; C{{relative to}}:::decision
+  C e1@--&gt; D([**Reality** of nature]):::standard
     subgraph one [" "]
   D --&gt; D.1{{is}}:::decision
   D.1 e2@--&gt; D.1.1([**TRUE**]):::trueclass
   D.1 e3@--&gt; D.1.2([**FALSE**]):::falseclass
     end
-  C e4@--&gt; E([**Myself**]):::standard
-  E --&gt; E.1{{seeming / appears}}:::decision
-  E.1.1 e5@--&gt; F.1{{convincing / coherent}}:::decision  
+  C e4@--&gt; E([Me, **Myself**, and I]):::standard
+  E --&gt; E.1{{seeming or appears}}:::decision
+  E.1.1 e5@--&gt; F.1{{convincing or coherent}}:::decision  
   E.1 e6@--&gt; E.1.1([**TRUE**]):::trueclass e8@--&gt; E.1.1.1([Accept]):::acceptclass
   E.1 e7@--&gt; E.1.2([**FALSE**]):::falseclass e9@--&gt; E.1.2.1([Reject]):::rejectclass
-  F.1.1 e10@--&gt; G.1{{contradicted by other impressions}}:::decision
+  F.1.1 e10@--&gt; G.1{{antagonistic impressions}}:::decision
   F.1 e11@--&gt; F.1.1([**TRUE**]):::trueclass e15@--&gt; F.1.1.1([Accept]):::acceptclass
   F.1 e12@--&gt; F.1.2([**FALSE**]):::falseclass e16@--&gt; F.1.2.1([Reject]):::rejectclass  
   G.1 e13@--&gt; G.1.1([**TRUE**]):::trueclass e17@--&gt; G.1.1.1([Reject]):::rejectclass
@@ -585,7 +586,7 @@ Figure&nbsp;10.2: Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur 
   classDef decision fill:#FCA63680,color:black
   classDef trueclass fill:#0D088780,color:black
   classDef falseclass fill:#E1646280,color:black
-  classDef acceptclass fill:#F2F2F20,color:black
+  classDef acceptclass fill:#F2F2F2,color:black
   classDef rejectclass fill:#F2F2F2,color:black
   style one fill:#e5e5e5,color:black
 </pre>
@@ -1411,24 +1412,24 @@ Figure&nbsp;10.9: foo
 <span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="in">```{mermaid}</span></span>
 <span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a>%%| label: fig-mermaid<span class="bn">-01</span></span>
-<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a>%%| fig-width: <span class="dv">7</span></span>
-<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a>%%| fig-cap: <span class="ot">"</span><span class="st">Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur untereinander. Die Behandlungen sind in den Tischen genested und die Tische in den Gewächshäusern.</span><span class="ot">"</span></span>
-<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
-<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a>  A([*<span class="dt">*Impression</span>**</span>
-<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a>  of an object, thing, <span class="ot">or</span> observation]):::standard --&gt; C{{relative to}}:::decision</span>
-<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a>  C e1<span class="wa">@-</span>-&gt; D([*<span class="dt">*Reality</span>*<span class="ot">*</span>]):::standard</span>
+<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a>%%| fig-cap: <span class="ot">"</span><span class="st">Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur untereinander. Die Behandlungen sind in den Tischen genested und die Tische in den Gewächshäusern.</span><span class="ot">"</span></span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a>flowchart TD</span>
+<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a>  A(*<span class="dt">*Impression</span>**</span>
+<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a>  of an object <span class="ot">or</span> observation</span>
+<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a>  <span class="dt">*Impression</span> of nature<span class="ot">*</span>):::standard --&gt; C{{relative to}}:::decision</span>
+<span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a>  C e1<span class="wa">@-</span>-&gt; D([*<span class="dt">*Reality</span>*<span class="ot">*</span> of nature]):::standard</span>
 <span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a>    subgraph one [<span class="ot">"</span><span class="st"> </span><span class="ot">"</span>]</span>
 <span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a>  D --&gt; D.<span class="dv">1</span>{{is}}:::decision</span>
 <span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a>  D.<span class="dv">1</span> e2<span class="wa">@-</span>-&gt; D.<span class="fl">1.1</span>([*<span class="dt">*TRUE</span>*<span class="ot">*</span>]):::trueclass</span>
 <span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a>  D.<span class="dv">1</span> e3<span class="wa">@-</span>-&gt; D.<span class="fl">1.2</span>([*<span class="dt">*FALSE</span>*<span class="ot">*</span>]):::falseclass</span>
 <span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a>    end</span>
-<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a>  C e4<span class="wa">@-</span>-&gt; E([*<span class="dt">*Myself</span>*<span class="ot">*</span>]):::standard</span>
-<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a>  E --&gt; E.<span class="dv">1</span>{{seeming / appears}}:::decision</span>
-<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a>  E.<span class="fl">1.1</span> e5<span class="wa">@-</span>-&gt; F.<span class="dv">1</span>{{convincing / coherent}}:::decision  </span>
+<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a>  C e4<span class="wa">@-</span>-&gt; E([Me, *<span class="dt">*Myself</span>*<span class="wa">*,</span> <span class="ot">and</span> I]):::standard</span>
+<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a>  E --&gt; E.<span class="dv">1</span>{{seeming <span class="ot">or</span> appears}}:::decision</span>
+<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a>  E.<span class="fl">1.1</span> e5<span class="wa">@-</span>-&gt; F.<span class="dv">1</span>{{convincing <span class="ot">or</span> coherent}}:::decision  </span>
 <span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a>  E.<span class="dv">1</span> e6<span class="wa">@-</span>-&gt; E.<span class="fl">1.1</span>([*<span class="dt">*TRUE</span>*<span class="ot">*</span>]):::trueclass e8<span class="wa">@-</span>-&gt; E.<span class="fl">1.1</span>.<span class="dv">1</span>([Accept]):::acceptclass</span>
 <span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a>  E.<span class="dv">1</span> e7<span class="wa">@-</span>-&gt; E.<span class="fl">1.2</span>([*<span class="dt">*FALSE</span>*<span class="ot">*</span>]):::falseclass e9<span class="wa">@-</span>-&gt; E.<span class="fl">1.2</span>.<span class="dv">1</span>([Reject]):::rejectclass</span>
-<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a>  F.<span class="fl">1.1</span> e10<span class="wa">@-</span>-&gt; G.<span class="dv">1</span>{{contradicted by other impressions}}:::decision</span>
+<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a>  F.<span class="fl">1.1</span> e10<span class="wa">@-</span>-&gt; G.<span class="dv">1</span>{{antagonistic impressions}}:::decision</span>
 <span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a>  F.<span class="dv">1</span> e11<span class="wa">@-</span>-&gt; F.<span class="fl">1.1</span>([*<span class="dt">*TRUE</span>*<span class="ot">*</span>]):::trueclass e15<span class="wa">@-</span>-&gt; F.<span class="fl">1.1</span>.<span class="dv">1</span>([Accept]):::acceptclass</span>
 <span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a>  F.<span class="dv">1</span> e12<span class="wa">@-</span>-&gt; F.<span class="fl">1.2</span>([*<span class="dt">*FALSE</span>*<span class="ot">*</span>]):::falseclass e16<span class="wa">@-</span>-&gt; F.<span class="fl">1.2</span>.<span class="dv">1</span>([Reject]):::rejectclass  </span>
 <span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a>  G.<span class="dv">1</span> e13<span class="wa">@-</span>-&gt; G.<span class="fl">1.1</span>([*<span class="dt">*TRUE</span>*<span class="ot">*</span>]):::trueclass e17<span class="wa">@-</span>-&gt; G.<span class="fl">1.1</span>.<span class="dv">1</span>([Reject]):::rejectclass</span>
@@ -1456,7 +1457,7 @@ Figure&nbsp;10.9: foo
 <span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a>  classDef decision fill:<span class="co">#FCA63680,color:black</span></span>
 <span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a>  classDef trueclass fill:<span class="co">#0D088780,color:black</span></span>
 <span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>  classDef falseclass fill:<span class="co">#E1646280,color:black</span></span>
-<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a>  classDef acceptclass fill:<span class="co">#F2F2F20,color:black</span></span>
+<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a>  classDef acceptclass fill:<span class="co">#F2F2F2,color:black</span></span>
 <span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a>  classDef rejectclass fill:<span class="co">#F2F2F2,color:black</span></span>
 <span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a>  style one fill:<span class="co">#e5e5e5,color:black</span></span>
 <span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>

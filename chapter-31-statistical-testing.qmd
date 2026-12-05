@@ -55,24 +55,24 @@ flowchart LR
 
 ```{mermaid}
 %%| label: fig-mermaid-01
-%%| fig-width: 7
 %%| fig-cap: "Beispiel für drei Faktoren und deren Abhänigigkeitsstruktur untereinander. Die Behandlungen sind in den Tischen genested und die Tische in den Gewächshäusern."
 
 flowchart TD
-  A([**Impression**
-  of an object, thing, or observation]):::standard --> C{{relative to}}:::decision
-  C e1@--> D([**Reality**]):::standard
+  A(**Impression**
+  of an object or observation
+  *Impression of nature*):::standard --> C{{relative to}}:::decision
+  C e1@--> D([**Reality** of nature]):::standard
     subgraph one [" "]
   D --> D.1{{is}}:::decision
   D.1 e2@--> D.1.1([**TRUE**]):::trueclass
   D.1 e3@--> D.1.2([**FALSE**]):::falseclass
     end
-  C e4@--> E([**Myself**]):::standard
-  E --> E.1{{seeming / appears}}:::decision
-  E.1.1 e5@--> F.1{{convincing / coherent}}:::decision  
+  C e4@--> E([Me, **Myself**, and I]):::standard
+  E --> E.1{{seeming or appears}}:::decision
+  E.1.1 e5@--> F.1{{convincing or coherent}}:::decision  
   E.1 e6@--> E.1.1([**TRUE**]):::trueclass e8@--> E.1.1.1([Accept]):::acceptclass
   E.1 e7@--> E.1.2([**FALSE**]):::falseclass e9@--> E.1.2.1([Reject]):::rejectclass
-  F.1.1 e10@--> G.1{{contradicted by other impressions}}:::decision
+  F.1.1 e10@--> G.1{{antagonistic impressions}}:::decision
   F.1 e11@--> F.1.1([**TRUE**]):::trueclass e15@--> F.1.1.1([Accept]):::acceptclass
   F.1 e12@--> F.1.2([**FALSE**]):::falseclass e16@--> F.1.2.1([Reject]):::rejectclass  
   G.1 e13@--> G.1.1([**TRUE**]):::trueclass e17@--> G.1.1.1([Reject]):::rejectclass
@@ -100,7 +100,7 @@ flowchart TD
   classDef decision fill:#FCA63680,color:black
   classDef trueclass fill:#0D088780,color:black
   classDef falseclass fill:#E1646280,color:black
-  classDef acceptclass fill:#F2F2F20,color:black
+  classDef acceptclass fill:#F2F2F2,color:black
   classDef rejectclass fill:#F2F2F2,color:black
   style one fill:#e5e5e5,color:black
 ```
