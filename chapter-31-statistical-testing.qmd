@@ -17,12 +17,8 @@ source("images/part_3/part_3_theory_testing.R")
 
 flowchart LR
   A([Statistical test]):::standard --> B{"$$T_D \leq T_{\alpha = 5\%}"$$}:::decision
-  B e1@--> C([TRUE]):::trueclass e3@--> E([Reject $$\;H_0$$]):::rejectclass
-  B e2@--> D([FALSE]):::falseclass e4@--> F([Accept $$\;H_0$$]):::acceptclass    
-  e1@{ curve: linear }
-  e2@{ curve: linear }  
-  e3@{ curve: linear }   
-  e4@{ curve: linear } 
+  B --> C([TRUE]):::trueclass --> E([Reject $$\;H_0$$]):::rejectclass
+  B --> D([FALSE]):::falseclass --> F([Accept $$\;H_0$$]):::acceptclass    
   linkStyle default stroke:black
   classDef standard fill:#F2F2F2,color:black  
   classDef decision fill:#FCA63680,color:black,font-size:24px
@@ -38,12 +34,8 @@ flowchart LR
 
 flowchart LR
   A([Statistical test]):::standard --> B{$$p \leq \alpha$$}:::decision
-  B e1@--> C([TRUE]):::trueclass e3@--> E([Reject $$\;H_0$$]):::rejectclass
-  B e2@--> D([FALSE]):::falseclass e4@--> F([Accept $$\;H_0$$]):::acceptclass    
-  e1@{ curve: linear }
-  e2@{ curve: linear }  
-  e3@{ curve: linear }   
-  e4@{ curve: linear } 
+  B --> C([TRUE]):::trueclass --> E([Reject $$\;H_0$$]):::rejectclass
+  B --> D([FALSE]):::falseclass --> F([Accept $$\;H_0$$]):::acceptclass    
   linkStyle default stroke:black
   classDef standard fill:#F2F2F2,color:black  
   classDef decision fill:#FCA63680,color:black,font-size:24px
